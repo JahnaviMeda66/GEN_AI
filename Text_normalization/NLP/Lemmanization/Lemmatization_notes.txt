@@ -1,0 +1,13 @@
+What is Lemmantization ?
+
+Lemmantization is a NLP Technique that reduces the wordss to its
+roots or base from as per Dictionary
+
+It uses parts of speech(POS)
+
+Examples:
+
+Reading -> Read
+Studies -> study
+removing -> remove
+reduces -> reduce
